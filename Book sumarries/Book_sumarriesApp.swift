@@ -4,6 +4,14 @@
 //
 //  Created by Verk on 8/9/25.
 //
+//  EPUB Reader App - Phase 1
+//  Features:
+//  • Local EPUB file scanning from iCloud Drive folder
+//  • Reading progress tracking with SwiftData
+//  • AI-powered summaries using Google Gemini API
+//  • Customizable reading themes and typography
+//  • VoiceOver accessibility support
+//
 
 import SwiftUI
 import SwiftData
@@ -12,7 +20,9 @@ import SwiftData
 struct Book_sumarriesApp: App {
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
-            Item.self,
+            Book.self,
+            Summary.self,
+            AppSettings.self,
         ])
         let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
 
@@ -25,7 +35,7 @@ struct Book_sumarriesApp: App {
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomeView()
         }
         .modelContainer(sharedModelContainer)
     }

@@ -1,0 +1,43 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode
+DerivedData/
+*.xcscmblueprint
+*.xccheckout
+*.xcuserstate
+*.xcuserdatad/
+*.moved-aside
+
+# Workspaces user data
+*.xcworkspace/xcuserdata/
+Book sumarries.xcodeproj/xcuserdata/
+Book sumarries.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Swift Package Manager / SwiftPM
+.build/
+.swiftpm/
+Packages/
+
+# Carthage / CocoaPods (not used, but safe)
+Carthage/
+Pods/
+
+# Debug symbols
+*.dSYM
+
+# Editor/Tooling
+.vscode/
+.idea/
+.cursor/
+
+# Local clones / references
+swift-toolkit/
+
+# Logs
+*.log
+
+# Env
+.env 

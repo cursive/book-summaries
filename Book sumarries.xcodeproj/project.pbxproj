@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		5C3245FC2E48581900F7BA4E /* ReadiumNavigator in Frameworks */ = {isa = PBXBuildFile; productRef = 5C3245FB2E48581900F7BA4E /* ReadiumNavigator */; };
+		5C3245FE2E48581900F7BA4E /* ReadiumShared in Frameworks */ = {isa = PBXBuildFile; productRef = 5C3245FD2E48581900F7BA4E /* ReadiumShared */; };
+		5C3246002E48581900F7BA4E /* ReadiumStreamer in Frameworks */ = {isa = PBXBuildFile; productRef = 5C3245FF2E48581900F7BA4E /* ReadiumStreamer */; };
+		5C3246092E486C6400F7BA4E /* ReadiumAdapterGCDWebServer in Frameworks */ = {isa = PBXBuildFile; productRef = 5C3246082E486C6400F7BA4E /* ReadiumAdapterGCDWebServer */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		5C3245D92E4850DF00F7BA4E /* Book sumarries.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Book sumarries.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +43,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5C3245FC2E48581900F7BA4E /* ReadiumNavigator in Frameworks */,
+				5C3246092E486C6400F7BA4E /* ReadiumAdapterGCDWebServer in Frameworks */,
+				5C3246002E48581900F7BA4E /* ReadiumStreamer in Frameworks */,
+				5C3245FE2E48581900F7BA4E /* ReadiumShared in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -46,6 +57,7 @@
 			isa = PBXGroup;
 			children = (
 				5C3245DB2E4850DF00F7BA4E /* Book sumarries */,
+				5C3246072E486C6400F7BA4E /* Frameworks */,
 				5C3245DA2E4850DF00F7BA4E /* Products */,
 			);
 			sourceTree = "<group>";
@@ -56,6 +68,13 @@
 				5C3245D92E4850DF00F7BA4E /* Book sumarries.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		5C3246072E486C6400F7BA4E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -78,6 +97,10 @@
 			);
 			name = "Book sumarries";
 			packageProductDependencies = (
+				5C3245FB2E48581900F7BA4E /* ReadiumNavigator */,
+				5C3245FD2E48581900F7BA4E /* ReadiumShared */,
+				5C3245FF2E48581900F7BA4E /* ReadiumStreamer */,
+				5C3246082E486C6400F7BA4E /* ReadiumAdapterGCDWebServer */,
 			);
 			productName = "Book sumarries";
 			productReference = 5C3245D92E4850DF00F7BA4E /* Book sumarries.app */;
@@ -107,6 +130,9 @@
 			);
 			mainGroup = 5C3245D02E4850DF00F7BA4E;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				5C3245FA2E48581900F7BA4E /* XCRemoteSwiftPackageReference "swift-toolkit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 5C3245DA2E4850DF00F7BA4E /* Products */;
 			projectDirPath = "";
@@ -337,6 +363,40 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		5C3245FA2E48581900F7BA4E /* XCRemoteSwiftPackageReference "swift-toolkit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/readium/swift-toolkit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.3.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5C3245FB2E48581900F7BA4E /* ReadiumNavigator */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5C3245FA2E48581900F7BA4E /* XCRemoteSwiftPackageReference "swift-toolkit" */;
+			productName = ReadiumNavigator;
+		};
+		5C3245FD2E48581900F7BA4E /* ReadiumShared */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5C3245FA2E48581900F7BA4E /* XCRemoteSwiftPackageReference "swift-toolkit" */;
+			productName = ReadiumShared;
+		};
+		5C3245FF2E48581900F7BA4E /* ReadiumStreamer */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5C3245FA2E48581900F7BA4E /* XCRemoteSwiftPackageReference "swift-toolkit" */;
+			productName = ReadiumStreamer;
+		};
+		5C3246082E486C6400F7BA4E /* ReadiumAdapterGCDWebServer */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5C3245FA2E48581900F7BA4E /* XCRemoteSwiftPackageReference "swift-toolkit" */;
+			productName = ReadiumAdapterGCDWebServer;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 5C3245D12E4850DF00F7BA4E /* Project object */;
 }
